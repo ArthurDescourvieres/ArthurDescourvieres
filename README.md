@@ -15,7 +15,7 @@
 
 J'automatise le trajet d'un `git push` jusqu'à la production : tests, scan de sécurité, déploiement.
 
-> **Je cherche un CDI DevOps / SRE à partir de l'été 2027**, à Marseille, en région PACA ou en télétravail.
+🎯 **Je cherche un CDI DevOps / SRE à partir de l'été 2027 — Marseille, PACA ou télétravail.**
 
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" alt="Docker" />
