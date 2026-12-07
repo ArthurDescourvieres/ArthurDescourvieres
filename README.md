@@ -13,7 +13,7 @@
 
 ---
 
-Développeur web passé au DevOps, j'aime faire le lien entre ceux qui écrivent le code et ceux qui le font tourner : des déploiements sans stress, une infra que toute l'équipe comprend.
+J'ai 23 ans et je suis alternant DevOps à L'Atelier de La Plateforme, à Marseille.
 
 🎯 **Je cherche un CDI DevOps / SRE à partir de l'été 2027 — Marseille, PACA ou télétravail.**
 
