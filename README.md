@@ -22,21 +22,10 @@ Je suis passé du développement web au DevOps : je sais donc ce qu'un développ
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,bash,nginx,prometheus,git&theme=dark" alt="Outils DevOps" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=go,ts,nodejs,py,postgres,redis,react,nestjs,prisma&theme=dark" alt="Langages et bases de données" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,bash,go,postgres,prometheus&theme=dark" alt="Docker, Kubernetes, GitHub Actions, Linux, Bash, Go, PostgreSQL, Prometheus" />
 </p>
 
-| Domaine | Ce que j'utilise |
-|---|---|
-| CI/CD | GitHub Actions, GoReleaser, GHCR, publication npm avec provenance |
-| Conteneurs et orchestration | Docker, Docker Compose, Kubernetes (Deployment, Service, Ingress) |
-| Réseau et exposition | Traefik, Caddy, nginx, TLS (mkcert en local) |
-| Sécurité de la chaîne | Trivy, gitleaks, govulncheck, sommes SHA-256, secrets hors dépôt |
-| Observabilité | Métriques Prometheus, sondes liveness / readiness, logs JSON structurés |
-| Exploitation | Déploiement sur VPS par SSH, sauvegarde et restauration PostgreSQL, rotation des logs, runbooks |
-| Performance | k6, ghz, benchmarks reproductibles |
+Mes projets n'utilisent pas encore Terraform ni Ansible, mais j'ai appris Go et Kubernetes en les mettant en pratique sur projet : je prends un nouvel outil en main vite.
 
 ## Projets phares
 
