@@ -22,7 +22,14 @@ Je suis passé du développement web au DevOps : je sais donc ce qu'un développ
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,linux,bash,go,postgres,prometheus&theme=dark" alt="Docker, Kubernetes, GitHub Actions, Linux, Bash, Go, PostgreSQL, Prometheus" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=for-the-badge" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white&style=for-the-badge" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white&style=for-the-badge" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge" alt="Linux" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white&style=for-the-badge" alt="Bash" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white&style=for-the-badge" alt="Go" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white&style=for-the-badge" alt="Prometheus" />
 </p>
 
 Mes projets n'utilisent pas encore Terraform ni Ansible, mais j'ai appris Go et Kubernetes en les mettant en pratique sur projet : je prends un nouvel outil en main vite.
